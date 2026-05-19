@@ -1,0 +1,2 @@
+-- V1 does not use Supabase Auth or RLS.
+-- All database access goes through server-side code with the service role key.
